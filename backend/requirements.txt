@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+pymupdf
+imageio-ffmpeg
+edge-tts
+anthropic
